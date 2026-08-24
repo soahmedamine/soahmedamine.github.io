@@ -875,7 +875,15 @@ section { padding: 6.5rem 0; position: relative; }
 .skill-item .fa-cube { color: #5b8def; }
 .skill-item .fa-server { color: #64748b; }
 .skill-item .fa-database { color: #00758f; }
-[data-theme="dark"] .skill-item .fa-symfony { color: #e2e8f0; }
+.skill-item .fa-java { color: #ea2d2e; }
+.skill-item .fa-php { color: #777bb4; }
+.skill-item .fa-github { color: #24292e; }
+.skill-item .fa-dharmachakra { color: #326ce5; }
+.skill-item .fa-brain { color: #a855f7; }
+.skill-item .fa-key { color: #eab308; }
+.skill-item .fa-google { color: #4285f4; }
+[data-theme="dark"] .skill-item .fa-symfony,
+[data-theme="dark"] .skill-item .fa-github { color: #e2e8f0; }
 
 /* ============================================================
    Projects (accordion)
@@ -1002,6 +1010,71 @@ section { padding: 6.5rem 0; position: relative; }
     transition: gap 0.25s var(--ease), color 0.25s var(--ease);
 }
 .project-link:hover { gap: 0.7rem; color: var(--accent-hover); }
+
+/* ============================================================
+   Certifications
+   ============================================================ */
+.certifications-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.cert-card {
+    background: var(--card);
+    padding: 1.6rem;
+    border-radius: var(--radius);
+    border: 1px solid var(--card-border);
+    box-shadow: var(--shadow-sm);
+    text-align: center;
+    transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.35s var(--ease);
+}
+.cert-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--accent);
+}
+
+.cert-icon {
+    font-size: 1.6rem;
+    color: var(--accent);
+    margin-bottom: 0.8rem;
+}
+
+.cert-title {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    color: var(--text);
+    margin-bottom: 0.4rem;
+    line-height: 1.35;
+}
+
+.cert-issuer {
+    color: var(--text-secondary);
+    font-size: 0.88rem;
+    font-weight: 500;
+    margin-bottom: 0.3rem;
+}
+
+.cert-date {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+}
+
+.cert-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    margin-top: 0.9rem;
+    color: var(--accent);
+    font-weight: 600;
+    font-size: 0.82rem;
+    transition: gap 0.25s var(--ease), color 0.25s var(--ease);
+}
+.cert-link:hover { gap: 0.6rem; color: var(--accent-hover); }
 
 /* ============================================================
    Contact

@@ -24,6 +24,7 @@ const translations = {
         'nav-about': 'About',
         'nav-skills': 'Skills',
         'nav-projects': 'Projects',
+        'nav-certifications': 'Certifications',
         'nav-contact': 'Contact',
         'hero-badge': 'Available for new projects',
         'hero-greeting': "Hi, I'm",
@@ -58,14 +59,18 @@ const translations = {
         'skills-apis': 'APIs & Web Services',
         'skills-team': 'Team & Leadership',
         'skills-systems': 'Systems & Virtualization',
+        'skills-proglang': 'Programming Languages',
+        'skills-cloudai': 'Cloud & AI',
         // Timeline
-        'timeline-architect': 'Software Architect Engineer',
-        'timeline-fullstack': 'Full Stack Developer',
-        'timeline-junior': 'Junior Developer',
+        'timeline-pfe': 'End-of-Studies Internship — TCE / EMDEP',
+        'timeline-sofima': 'Engineering Internship — Sofima Filters',
+        'timeline-biat': 'Corporate Immersion Internship — BIAT',
+        'timeline-freelance': 'Full Stack Developer (Freelance)',
+        'timeline-devolution': 'Internship — Devolution',
         // Stats
-        'stats-experience': 'Years Experience',
-        'stats-projects': 'Projects Completed',
-        'stats-technologies': 'Technologies',
+        'stats-experience': 'Years Coding',
+        'stats-projects': 'Projects Delivered',
+        'stats-technologies': 'Certifications Earned',
         // Contact
         'contact-email': 'soualhi.ahmedamine@esprit.tn',
         'contact-phone': '+216 53969043',
@@ -73,22 +78,29 @@ const translations = {
         // Footer
         'footer-text': '© 2025 Ahmed Amine. All rights reserved.',
         // Projects
-        'project-hotel-title': 'E-commerce Platform',
-        'project-hotel-desc': 'Comprehensive e-commerce platform with product catalog, shopping cart, and payment integration',
-        'project-mobile-title': 'Mobile Application Development',
-        'project-mobile-desc': 'Cross-platform mobile applications with modern UI/UX design and backend integration',
-        'project-web-title': 'Full-Stack Web Applications',
-        'project-web-desc': 'Enterprise-level web applications with scalable architecture and modern technology stack',
-        'project-iot-title': 'IoT & Embedded Systems',
-        'project-iot-desc': 'Internet of Things solutions with sensor integration, data collection, and real-time monitoring',
+        'project-visualaid-title': 'VISUAL AID – 3D Assembly Visualization Platform',
+        'project-visualaid-desc': 'Full-stack, containerized platform that ingests industrial STEP CAD files, decomposes assembly hierarchies, and delivers interactive 3D, barcode-driven guidance to shop-floor operators — deployed in production at the EMTN (Morneg) facility.',
+        'project-sofima-title': 'SOFIMA – Industrial Maintenance System',
+        'project-sofima-desc': 'Comprehensive industrial maintenance management system with role-based access control and workflow automation, deployed to production on an OVH VPS.',
+        'project-maghrebia-title': 'Maghrebia Assurance – Smart Insurance Platform',
+        'project-maghrebia-desc': 'Led a team building a modular, AI-powered insurance platform with contract & claims management, fraud detection, and payment prediction.',
+        'project-projectx-title': 'Project X – Micro Bank Credit Platform',
+        'project-projectx-desc': 'Mobile-first micro-banking platform for credit and loan tracking, migrated from Scala/Flutter to ASP.NET Core for improved scalability.',
+        'project-biat-title': 'BIAT – Legal Chatbot for Banking Sector',
+        'project-biat-desc': 'Legal chatbot for the banking sector built with NLP and deep learning, automating legal inquiries and enhancing customer support.',
         'project-code': 'Code',
-        'project-demo': 'Demo'
+        'project-demo': 'Demo',
+        // Certifications
+        'certifications-eyebrow': 'Always learning',
+        'certifications-title': 'Certifications',
+        'cert-view': 'View Credential'
     },
     fr: {
         'nav-home': 'Accueil',
         'nav-about': 'À Propos',
         'nav-skills': 'Compétences',
         'nav-projects': 'Projets',
+        'nav-certifications': 'Certifications',
         'nav-contact': 'Contact',
         'hero-badge': 'Disponible pour de nouveaux projets',
         'hero-greeting': 'Bonjour, je suis',
@@ -123,14 +135,18 @@ const translations = {
         'skills-apis': 'APIs & Services Web',
         'skills-team': 'Équipe & Leadership',
         'skills-systems': 'Systèmes & Virtualisation',
+        'skills-proglang': 'Langages de Programmation',
+        'skills-cloudai': 'Cloud & IA',
         // Timeline
-        'timeline-architect': 'Ingénieur Architecte Logiciel',
-        'timeline-fullstack': 'Développeur Full Stack',
-        'timeline-junior': 'Développeur Junior',
+        'timeline-pfe': 'Stage de Fin d\'Études — TCE / EMDEP',
+        'timeline-sofima': 'Stage d\'Ingénieur — Sofima Filters',
+        'timeline-biat': 'Stage d\'Immersion en Entreprise — BIAT',
+        'timeline-freelance': 'Développeur Full Stack (Freelance)',
+        'timeline-devolution': 'Stage de Formation Humaine et Sociale — Devolution',
         // Stats
-        'stats-experience': 'Années d\'Expérience',
-        'stats-projects': 'Projets Réalisés',
-        'stats-technologies': 'Technologies',
+        'stats-experience': 'Ans de Programmation',
+        'stats-projects': 'Projets Livrés',
+        'stats-technologies': 'Certifications Obtenues',
         // Contact
         'contact-email': 'soualhi.ahmedamine@esprit.tn',
         'contact-phone': '+216 53969043',
@@ -138,22 +154,29 @@ const translations = {
         // Footer
         'footer-text': '© 2025 Ahmed Amine. Tous droits réservés.',
         // Projects
-        'project-hotel-title': 'Plateforme E-commerce',
-        'project-hotel-desc': 'Plateforme e-commerce complète avec catalogue de produits, panier d\'achat et intégration de paiement',
-        'project-mobile-title': 'Développement d\'Applications Mobile',
-        'project-mobile-desc': 'Applications mobiles multiplateformes avec design UI/UX moderne et intégration backend',
-        'project-web-title': 'Applications Web Full-Stack',
-        'project-web-desc': 'Applications web de niveau entreprise avec architecture évolutive et pile technologique moderne',
-        'project-iot-title': 'IoT & Systèmes Embarqués',
-        'project-iot-desc': 'Solutions Internet des Objets avec intégration de capteurs, collecte de données et surveillance en temps réel',
+        'project-visualaid-title': 'VISUAL AID – Plateforme de Visualisation 3D',
+        'project-visualaid-desc': 'Plateforme full-stack conteneurisée qui ingère des fichiers CAO STEP industriels, décompose la hiérarchie d\'assemblage et fournit un guidage 3D interactif aux opérateurs — déployée en production sur le site EMTN (Morneg).',
+        'project-sofima-title': 'SOFIMA – Système de Maintenance Industrielle',
+        'project-sofima-desc': 'Système complet de gestion de maintenance industrielle avec contrôle d\'accès par rôles et automatisation des flux de travail, déployé en production sur un VPS OVH.',
+        'project-maghrebia-title': 'Maghrebia Assurance – Plateforme d\'Assurance Intelligente',
+        'project-maghrebia-desc': 'Direction d\'une équipe pour une plateforme d\'assurance intelligente intégrant IA et microservices : gestion des contrats, détection de fraude et prédiction de paiement.',
+        'project-projectx-title': 'Project X – Plateforme Micro-Bancaire',
+        'project-projectx-desc': 'Plateforme mobile-first de micro-crédit et suivi de prêts, migrée de Scala/Flutter vers ASP.NET Core pour une meilleure scalabilité.',
+        'project-biat-title': 'BIAT – Chatbot Juridique',
+        'project-biat-desc': 'Chatbot juridique pour le secteur bancaire basé sur le NLP et le Deep Learning, automatisant les requêtes clients.',
         'project-code': 'Code',
-        'project-demo': 'Démo'
+        'project-demo': 'Démo',
+        // Certifications
+        'certifications-eyebrow': 'Toujours en apprentissage',
+        'certifications-title': 'Certifications',
+        'cert-view': 'Voir le Certificat'
     },
     ar: {
         'nav-home': 'الرئيسية',
         'nav-about': 'نبذة عني',
         'nav-skills': 'المهارات',
         'nav-projects': 'المشاريع',
+        'nav-certifications': 'الشهادات',
         'nav-contact': 'التواصل',
         'hero-badge': 'متاح لمشاريع جديدة',
         'hero-greeting': 'مرحباً، أنا',
@@ -188,14 +211,18 @@ const translations = {
         'skills-apis': 'واجهات برمجة التطبيقات',
         'skills-team': 'الفريق والقيادة',
         'skills-systems': 'الأنظمة والمحاكاة',
+        'skills-proglang': 'لغات البرمجة',
+        'skills-cloudai': 'الحوسبة السحابية والذكاء الاصطناعي',
         // Timeline
-        'timeline-architect': 'مهندس معماري برمجيات',
-        'timeline-fullstack': 'مطور متكامل',
-        'timeline-junior': 'مطور مبتدئ',
+        'timeline-pfe': 'تدريب نهاية الدراسة — TCE / EMDEP',
+        'timeline-sofima': 'تدريب هندسي — Sofima Filters',
+        'timeline-biat': 'تدريب اندماج في الشركة — BIAT',
+        'timeline-freelance': 'مطور متكامل (عمل حر)',
+        'timeline-devolution': 'تدريب — Devolution',
         // Stats
-        'stats-experience': 'سنوات الخبرة',
-        'stats-projects': 'المشاريع المنجزة',
-        'stats-technologies': 'التقنيات',
+        'stats-experience': 'سنوات البرمجة',
+        'stats-projects': 'مشاريع منجزة',
+        'stats-technologies': 'الشهادات المكتسبة',
         // Contact
         'contact-email': 'soualhi.ahmedamine@esprit.tn',
         'contact-phone': '+216 53969043',
@@ -203,22 +230,29 @@ const translations = {
         // Footer
         'footer-text': '© 2025 أحمد أمين. جميع الحقوق محفوظة.',
         // Projects
-        'project-hotel-title': 'منصة التجارة الإلكترونية',
-        'project-hotel-desc': 'منصة تجارة إلكترونية شاملة مع كتالوج المنتجات وسلة التسوق وتكامل الدفع',
-        'project-mobile-title': 'تطوير تطبيقات الجوال',
-        'project-mobile-desc': 'تطبيقات جوال متعددة المنصات مع تصميم واجهة مستخدم حديث وتكامل خلفي',
-        'project-web-title': 'تطبيقات ويب متكاملة',
-        'project-web-desc': 'تطبيقات ويب على مستوى المؤسسات مع هندسة قابلة للتوسع ومجموعة تقنيات حديثة',
-        'project-iot-title': 'إنترنت الأشياء والأنظمة المدمجة',
-        'project-iot-desc': 'حلول إنترنت الأشياء مع تكامل أجهزة الاستشعار وجمع البيانات والمراقبة في الوقت الفعلي',
+        'project-visualaid-title': 'VISUAL AID – منصة تصور ثلاثي الأبعاد',
+        'project-visualaid-desc': 'منصة متكاملة ومُحوسبة بالحاويات تستوعب ملفات CAD الصناعية بصيغة STEP، وتفكك التسلسل الهرمي للتجميع، وتوفر إرشادات ثلاثية الأبعاد تفاعلية لعمال خط الإنتاج — تم نشرها في بيئة الإنتاج في منشأة EMTN (مرناق).',
+        'project-sofima-title': 'SOFIMA – نظام الصيانة الصناعية',
+        'project-sofima-desc': 'نظام شامل لإدارة الصيانة الصناعية مع التحكم في الوصول حسب الأدوار وأتمتة سير العمل، تم نشره في الإنتاج على خادم OVH VPS.',
+        'project-maghrebia-title': 'Maghrebia Assurance – منصة تأمين ذكية',
+        'project-maghrebia-desc': 'قيادة فريق لبناء منصة تأمين ذكية معيارية تعتمد على الذكاء الاصطناعي، تشمل إدارة العقود والمطالبات واكتشاف الاحتيال والتنبؤ بالمدفوعات.',
+        'project-projectx-title': 'Project X – منصة تمويل أصغر',
+        'project-projectx-desc': 'منصة تمويل أصغر متنقلة الأولوية للائتمان وتتبع القروض، تمت إعادة بنائها من Scala/Flutter إلى ASP.NET Core لتحسين قابلية التوسع.',
+        'project-biat-title': 'BIAT – روبوت محادثة قانوني',
+        'project-biat-desc': 'روبوت محادثة قانوني لقطاع البنوك مبني على معالجة اللغة الطبيعية والتعلم العميق، لأتمتة الاستفسارات القانونية وتحسين خدمة العملاء.',
         'project-code': 'الكود',
-        'project-demo': 'العرض التوضيحي'
+        'project-demo': 'العرض التوضيحي',
+        // Certifications
+        'certifications-eyebrow': 'التعلم المستمر',
+        'certifications-title': 'الشهادات',
+        'cert-view': 'عرض الشهادة'
     },
     de: {
         'nav-home': 'Startseite',
         'nav-about': 'Über Mich',
         'nav-skills': 'Fähigkeiten',
         'nav-projects': 'Projekte',
+        'nav-certifications': 'Zertifikate',
         'nav-contact': 'Kontakt',
         'hero-badge': 'Verfügbar für neue Projekte',
         'hero-greeting': 'Hallo, ich bin',
@@ -253,14 +287,18 @@ const translations = {
         'skills-apis': 'APIs & Webservices',
         'skills-team': 'Team & Führung',
         'skills-systems': 'Systeme & Virtualisierung',
+        'skills-proglang': 'Programmiersprachen',
+        'skills-cloudai': 'Cloud & KI',
         // Timeline
-        'timeline-architect': 'Software-Architektur-Ingenieur',
-        'timeline-fullstack': 'Full-Stack-Entwickler',
-        'timeline-junior': 'Junior-Entwickler',
+        'timeline-pfe': 'Abschlusspraktikum — TCE / EMDEP',
+        'timeline-sofima': 'Ingenieurpraktikum — Sofima Filters',
+        'timeline-biat': 'Unternehmenspraktikum — BIAT',
+        'timeline-freelance': 'Full-Stack-Entwickler (Freelance)',
+        'timeline-devolution': 'Praktikum — Devolution',
         // Stats
-        'stats-experience': 'Jahre Erfahrung',
+        'stats-experience': 'Jahre Coding',
         'stats-projects': 'Abgeschlossene Projekte',
-        'stats-technologies': 'Technologien',
+        'stats-technologies': 'Erworbene Zertifikate',
         // Contact
         'contact-email': 'soualhi.ahmedamine@esprit.tn',
         'contact-phone': '+216 53969043',
@@ -268,16 +306,22 @@ const translations = {
         // Footer
         'footer-text': '© 2025 Ahmed Amine. Alle Rechte vorbehalten.',
         // Projects
-        'project-hotel-title': 'E-Commerce-Plattform',
-        'project-hotel-desc': 'Umfassende E-Commerce-Plattform mit Produktkatalog, Warenkorb und Zahlungsintegration',
-        'project-mobile-title': 'Mobile App-Entwicklung',
-        'project-mobile-desc': 'Plattformübergreifende mobile Anwendungen mit modernem UI/UX-Design und Backend-Integration',
-        'project-web-title': 'Full-Stack-Webanwendungen',
-        'project-web-desc': 'Webanwendungen auf Unternehmensebene mit skalierbarer Architektur und modernem Technologie-Stack',
-        'project-iot-title': 'IoT & Eingebettete Systeme',
-        'project-iot-desc': 'Internet der Dinge-Lösungen mit Sensorintegration, Datenerfassung und Echtzeitüberwachung',
+        'project-visualaid-title': 'VISUAL AID – 3D-Visualisierungsplattform',
+        'project-visualaid-desc': 'Containerisierte Full-Stack-Plattform, die industrielle STEP-CAD-Dateien einliest, die Baugruppenhierarchie zerlegt und interaktive 3D-Anleitungen für Werkstattmitarbeiter liefert — im Produktivbetrieb am Standort EMTN (Morneg).',
+        'project-sofima-title': 'SOFIMA – Industrielles Wartungssystem',
+        'project-sofima-desc': 'Umfassendes System zur industriellen Wartungsverwaltung mit rollenbasierter Zugriffskontrolle und Workflow-Automatisierung, produktiv auf einem OVH-VPS bereitgestellt.',
+        'project-maghrebia-title': 'Maghrebia Assurance – Intelligente Versicherungsplattform',
+        'project-maghrebia-desc': 'Leitung eines Teams zum Aufbau einer modularen, KI-gestützten Versicherungsplattform mit Vertrags- und Schadensmanagement, Betrugserkennung und Zahlungsprognose.',
+        'project-projectx-title': 'Project X – Mikrokredit-Plattform',
+        'project-projectx-desc': 'Mobile-first Mikrokreditplattform für Kredite und Darlehensverfolgung, migriert von Scala/Flutter zu ASP.NET Core für bessere Skalierbarkeit.',
+        'project-biat-title': 'BIAT – Juristischer Chatbot',
+        'project-biat-desc': 'Juristischer Chatbot für den Bankensektor auf Basis von NLP und Deep Learning zur Automatisierung rechtlicher Anfragen.',
         'project-code': 'Code',
-        'project-demo': 'Demo'
+        'project-demo': 'Demo',
+        // Certifications
+        'certifications-eyebrow': 'Immer am Lernen',
+        'certifications-title': 'Zertifizierungen',
+        'cert-view': 'Zertifikat Ansehen'
     }
 };
 
@@ -475,16 +519,17 @@ function animateCounters() {
     counters.forEach(counter => {
         const target = parseInt(counter.innerText, 10);
         if (isNaN(target)) return;
-        if (prefersReducedMotion) { counter.innerText = target + '+'; return; }
+        const suffix = counter.innerText.trim().endsWith('+') ? '+' : '';
+        if (prefersReducedMotion) { counter.innerText = target + suffix; return; }
         let count = 0;
         const increment = target / 50;
         const update = () => {
             if (count < target) {
                 count += increment;
-                counter.innerText = Math.ceil(count) + '+';
+                counter.innerText = Math.ceil(count) + suffix;
                 setTimeout(update, 30);
             } else {
-                counter.innerText = target + '+';
+                counter.innerText = target + suffix;
             }
         };
         update();
